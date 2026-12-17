@@ -3,7 +3,13 @@
 </div>
 
 <div align="center">
-  <video src="https://github.com/user-attachments/assets/b6390039-3170-4ec8-9df5-f0198e23064c" controls></video>
+  <table>
+    <tr>
+      <td width="300">
+        <video src="https://github.com/user-attachments/assets/b6390039-3170-4ec8-9df5-f0198e23064c" controls width="300"></video>
+      </td>
+    </tr>
+  </table>
 </div>
 
 <p align="center">
